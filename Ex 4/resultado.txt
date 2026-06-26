@@ -1,0 +1,19 @@
+Propriedades de p1:
+Data: 15/10/23
+Hora: 14:30:00
+Paciente: Joao da Silva
+Medico: Dr. Roberto
+
+Propriedades de p2:
+Data: 20/03/07
+Hora: 15:30:00
+Paciente: Pernas
+Medico: Padre Fabio de Melo
+
+Propriedades de p1 alteradas:
+Data: 12/08/08
+Hora: 23:50:00
+Paciente: Tutu
+Medico: Drauzio Varela
+
+Quantidade final de consultas: 2
